@@ -3,4 +3,4 @@
 :HL["/swissauto/_next/static/media/7309d5682ef03964-s.p.0z0hpjmp_9hhf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"kontakti","h":64,"c":"$Q2"}]]
-0:{"b":"3LGMtrUyUtF-4lncRxeUg","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"I3jpAcaJjPUOuTeWOuoMu","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
